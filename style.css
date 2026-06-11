@@ -1,0 +1,294 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f2f2f2;
+    padding:30px;
+}
+
+.poster{
+    max-width:1400px;
+    margin:auto;
+    background:#fff;
+    border:4px solid #000;
+    padding:20px;
+}
+
+/* HEADER */
+.header{
+    display:flex;
+    justify-content:space-between;
+    gap:30px;
+    flex-wrap:wrap;
+    margin-bottom:30px;
+}
+
+.tag{
+    display:inline-block;
+    background:#8d6cff;
+    border:3px solid #000;
+    padding:10px 20px;
+    font-weight:bold;
+    margin-bottom:20px;
+}
+
+.title-section h1{
+    font-size:56px;
+    font-weight:900;
+    line-height:1.1;
+    margin-bottom:20px;
+}
+
+.subtitle{
+    display:inline-block;
+    background:#e6ff3f;
+    border:3px solid #000;
+    padding:10px 20px;
+    font-weight:bold;
+}
+
+.case-study-box{
+    display:flex;
+    gap:20px;
+    border:3px solid #000;
+    padding:15px;
+    max-width:500px;
+}
+
+.icon-box{
+    width:110px;
+    height:110px;
+    background:#8d6cff;
+    border:3px solid #000;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.user-icon{
+    font-size:40px;
+}
+
+.case-content h3{
+    margin-bottom:15px;
+}
+
+.case-content p{
+    line-height:1.7;
+}
+
+/* MAIN GRID */
+.main-grid{
+    display:grid;
+    grid-template-columns:
+        1fr
+        1fr
+        1fr
+        1fr
+        1fr
+        1fr;
+    gap:20px;
+}
+
+/* TITLES */
+.section-title{
+    background:#8d6cff;
+    border:3px solid #000;
+    padding:10px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.orange-title{
+    background:#ff7a2f;
+    border:3px solid #000;
+    padding:10px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.yellow-title{
+    background:#e6ff3f;
+    border:3px solid #000;
+    padding:10px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+/* BOXES */
+.research,
+.analyze,
+.issues,
+.solutions,
+.improvements,
+.impact{
+    border:3px solid #000;
+    padding:15px;
+    background:#fff;
+}
+
+.research ul,
+.issues ul,
+.improvements ul{
+    margin-top:15px;
+    padding-left:20px;
+    line-height:1.8;
+}
+
+.research h4{
+    margin-top:10px;
+}
+
+hr{
+    margin:20px 0;
+    border:1px dashed #000;
+}
+
+/* PHONE */
+.phone-card{
+    border:4px solid #000;
+    border-radius:30px;
+    padding:15px;
+    min-height:380px;
+}
+
+.phone-header{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.phone-card h2{
+    margin-bottom:20px;
+}
+
+.banner{
+    background:#8d6cff;
+    color:#fff;
+    border:2px solid #000;
+    padding:15px;
+    margin-bottom:20px;
+}
+
+.app-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:10px;
+}
+
+.app-grid div{
+    border:2px solid #000;
+    text-align:center;
+    padding:12px;
+}
+
+.bottom-nav{
+    margin-top:20px;
+    text-align:center;
+    font-size:12px;
+}
+
+/* IMPROVED APP */
+.improved input{
+    width:100%;
+    padding:10px;
+    border:2px solid #000;
+    margin-bottom:20px;
+}
+
+.categories{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+    margin-top:15px;
+}
+
+.categories div{
+    border:2px solid #000;
+    text-align:center;
+    padding:12px;
+}
+
+/* IMPACT */
+.impact-box{
+    border:3px solid #000;
+    padding:15px;
+    margin-bottom:15px;
+    font-weight:bold;
+}
+
+.quote{
+    background:#e6ff3f;
+    border:3px solid #000;
+    padding:15px;
+    margin-top:20px;
+    font-style:italic;
+}
+
+/* PROCESS */
+.process{
+    margin-top:30px;
+    display:grid;
+    grid-template-columns:
+        180px
+        repeat(5,1fr);
+    gap:15px;
+}
+
+.process-title{
+    background:#8d6cff;
+    border:3px solid #000;
+    padding:20px;
+    font-weight:bold;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.step{
+    border:3px solid #000;
+    padding:15px;
+}
+
+.step strong{
+    display:block;
+    margin-bottom:10px;
+}
+
+.step p{
+    line-height:1.6;
+}
+
+/* RESPONSIVE */
+@media(max-width:1200px){
+
+    .main-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .process{
+        grid-template-columns:1fr;
+    }
+}
+
+@media(max-width:768px){
+
+    .header{
+        flex-direction:column;
+    }
+
+    .title-section h1{
+        font-size:40px;
+    }
+
+    .main-grid{
+        grid-template-columns:1fr;
+    }
+
+    .case-study-box{
+        max-width:100%;
+    }
+}
